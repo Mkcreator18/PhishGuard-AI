@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="popup.css">
+    <title>PHISHGUARD 3.0</title>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="brand">
+                <span class="shield-icon">🛡️</span>
+                <h2>PHISHGUARD 3.0</h2>
+            </div>
+            <button id="theme-toggle" class="theme-btn" title="Toggle Light/Dark Theme">☀️</button>
+        </div>
+
+        <div class="status-card">
+            <div class="status-row">
+                <h1 id="main-status" class="status-text">SCANNING</h1>
+                <div class="meter-wrapper">
+                    <svg class="circular-chart" viewBox="0 0 36 36">
+                        <path class="circle-bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                        <path class="circle" id="risk-meter" stroke-dasharray="0, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                        <text x="18" y="22" class="percentage" id="risk-score">--%</text>
+                    </svg>
+                </div>
+            </div>
+            <div class="status-divider"></div>
+            <ul id="threat-list" class="threat-list">
+                <li class="safe-item">Analyzing current page...</li>
+            </ul>
+        </div>
+
+        <div class="threat-intel">
+            <span class="section-title">THREAT INTELLIGENCE</span>
+            <div class="intel-details">
+                <p>Provider: <span id="ip-provider">Tracing...</span></p>
+                <p>Domain Age: <span id="domain-age">Scanning...</span></p>
+                <p>SSL Cert: <span id="ssl-status">Verifying Validation...</span></p>
+            </div>
+        </div>
+
+        <div class="sandbox-box">
+            <span class="section-title">MANUAL SANDBOX VERIFICATION</span>
+            <textarea id="manual-input" placeholder="e.g. URGENT: Your account is locked. Verify at http://secure-verify.com"></textarea>
+            <button id="btn-manual-scan" class="btn btn-outline-cyan">RUN AI ANALYSIS</button>
+            <div id="sandbox-result" class="sandbox-result hidden"></div>
+        </div>
+
+        <button id="export-logs" class="btn btn-outline-red">EXPORT ANALYTICS & REPORT</button>
+
+        <div class="footer">
+            <p>Target: <span id="target-domain" class="truncate">Detecting...</span></p>
+        </div>
+    </div>
+    <script src="popup.js"></script>
+</body>
+</html>

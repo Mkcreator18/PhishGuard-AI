@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DANGER | PHISHGUARD 3.0</title>
+    <link rel="stylesheet" href="blocked.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="warning-icon">⚠</div>
+        <h1>PHISHGUARD 3.0</h1>
+        
+        <div class="alert-box">
+            <p><strong>ACCESS DENIED:</strong> This website has been flagged by our Heuristic AI engine as a high-risk phishing threat.</p>
+            <p style="font-size: 14px; color: #888; margin-top: 5px;">Continuing may result in identity theft or loss of sensitive data.</p>
+            
+            <ul id="reasons-list" class="threat-list"></ul>
+        </div>
+
+        <div class="btn-group">
+            <button id="btn-back" class="btn btn-danger">Go Back to Safety</button>
+            <button id="btn-advanced" class="btn btn-secondary">Advanced Options</button>
+        </div>
+
+        <div id="advanced-section" class="advanced-panel hidden">
+            <p class="advanced-text">The PhishGuard engine heavily advises against visiting this page. Attackers may trick you into doing something dangerous like installing software or revealing personal information (for example, passwords, phone numbers, or credit cards).</p>
+            <a id="link-proceed" class="proceed-link">Proceed to site (Unsafe)</a>
+        </div>
+    </div>
+
+    <script src="blocked.js"></script>
+</body>
+</html>
